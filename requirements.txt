@@ -1,3 +1,4 @@
 # WebSocket-библиотека (сервер + клиент). Версии 13+ содержат asyncio-API
 # websockets.asyncio.*, который использует проект.
 websockets>=13.0
+colorama>=0.4.6

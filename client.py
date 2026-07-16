@@ -23,6 +23,7 @@ import argparse
 import asyncio
 import sys
 
+import colorama
 import websockets
 from websockets.asyncio.client import connect
 from websockets.exceptions import ConnectionClosed
@@ -274,6 +275,7 @@ class ChatClient:
 
 
 def main() -> None:
+    colorama.init()
     parser = argparse.ArgumentParser(description="Терминальный чат — клиент")
     parser.add_argument("--name", help="ваше имя (иначе спросим)")
     parser.add_argument(
