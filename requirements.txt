@@ -1,0 +1,3 @@
+# WebSocket-библиотека (сервер + клиент). Версии 13+ содержат asyncio-API
+# websockets.asyncio.*, который использует проект.
+websockets>=13.0
